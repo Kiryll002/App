@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>src/images/body_1.png</file>
+        <file>src/images/free-icon-forward-8451435.png</file>
+        <file>src/images/head.png</file>
+        <file>src/images/icons8-home-96.png</file>
+        <file>src/images/icons8-вернуть-100.png</file>
+        <file>src/images/icons8-information.png</file>
+        <file>src/images/icons-settings.png</file>
+        <file>src/images/Lemt_logo.png</file>
+        <file>src/images/unnamed.jpg</file>
+        <file>src/images/down.png</file>
+        <file>src/images/right_hend.png</file>
+        <file>src/images/russia.png</file>
+        <file>src/images/england.png</file>
+        <file>src/images/Check.png</file>
+        <file>src/images/Square.png</file>
+        <file>src/images/result.jpg</file>
+        <file>src/images/right_hand.png</file>
+        <file>src/images/right_leg_bg_removed.png.png</file>
+        <file>src/images/torso.png</file>
+        <file>src/images/back.png</file>
+    </qresource>
+</RCC>

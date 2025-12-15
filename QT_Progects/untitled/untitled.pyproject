@@ -1,0 +1,9 @@
+{
+    "files": [
+        "widget.py",
+        "form.ui",
+        "images.qrc",
+        "PDF.py",
+        "ButtonReader.py"
+    ]
+}
