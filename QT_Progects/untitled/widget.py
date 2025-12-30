@@ -18,22 +18,21 @@ from PySide6.QtGui import QImage, QPixmap, QPainter, QPainterPath
 from PySide6.QtCore import Qt, QRectF
 import time
 
-# from reportlab.pdfgen.canvas import Canvas
-# from reportlab.lib.pagesizes import A4
-# from reportlab.lib.units import inch
-# from reportlab.pdfbase.ttfonts import TTFont  # Для работы с TTF-шрифтами
-# from reportlab.pdfbase import pdfmetrics
-# from reportlab.lib.units import mm
-# from reportlab.lib.colors import HexColor
+from reportlab.pdfgen.canvas import Canvas
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.units import inch
+from reportlab.pdfbase.ttfonts import TTFont  # Для работы с TTF-шрифтами
+from reportlab.pdfbase import pdfmetrics
+from reportlab.lib.units import mm
+from reportlab.lib.colors import HexColor
 
 from PySide6.QtWidgets import QApplication, QWidget, QMessageBox, QTableWidgetItem
-#QtGui, QtCore, QtWidgets
 from ui_form import Ui_Widget
 import random
 
 from ButtonReader import ButtonReader
 
-from PDF import create_pdf
+from pdf import create_pdf
 
 
 
@@ -43,6 +42,10 @@ class Widget(QWidget):
         self.descriptionEnabled = False
         self.ui = Ui_Widget()
         self.ui.setupUi(self)
+
+##############################      Стартовая страница
+        #self.ui.stackedWidget.setCurrentWidget(self.ui._1_login)
+
 ##################       кнопки назад
         self.ui.push_backButton_1.clicked.connect(lambda: self.ui.stackedWidget.setCurrentWidget(self.ui._1_login))
         self.ui.push_backButton_2.clicked.connect(lambda: self.ui.stackedWidget.setCurrentWidget(self.ui._2_pacient))
@@ -103,27 +106,18 @@ class Widget(QWidget):
 
 
 
-        ############################################# Комбобоксы
 
-        #text1 = self.ui.comboBox_1.currentText()
-
-
-
-
-
-        #self.ui.PDF_button.clicked.connect(self.create_pdf)
         self.ui.PDF_button.clicked.connect(self.save_pdf)
+
+
 
         self.ui.save_Doc_name.clicked.connect(self.data_Doc_save)
         self.ui.delete_button.clicked.connect(self._removeRow)
         self.ui.box_pacient.currentTextChanged.connect(self.update_label_FIO)
         self.ui.box_pacient.currentIndexChanged.connect(self._4_Xray)
-
         self.ui.box_doc.currentTextChanged.connect(self.update_label_doctor)
         self.ui.Button_save_pacient.clicked.connect(self.update_label_FIO)
-
         self.ui.pushButton_2.clicked.connect(self.mel_type)
-
         self.ui.push_backButton_17.clicked.connect(lambda: self.ui.stackedWidget.setCurrentWidget(self.ui._7_result))
 
 
@@ -219,27 +213,27 @@ class Widget(QWidget):
 
 
 
-        selected_8_1anamn_2 = []
+        # selected_8_1anamn_2 = []
 
-        if self.ui.checkBox_4.isChecked():
-            selected_8_1anamn_2.append(self.ui.checkBox_4.text())
+        # if self.ui.checkBox_4.isChecked():
+        #     selected_8_1anamn_2.append(self.ui.checkBox_4.text())
 
-        if self.ui.checkBox_7.isChecked():
-            selected_8_1anamn_2.append(self.ui.checkBox_7.text())
+        # if self.ui.checkBox_7.isChecked():
+        #     selected_8_1anamn_2.append(self.ui.checkBox_7.text())
 
-        if self.ui.checkBox_5.isChecked():
-            selected_8_1anamn_2.append(self.ui.checkBox_5.text())
+        # if self.ui.checkBox_5.isChecked():
+        #     selected_8_1anamn_2.append(self.ui.checkBox_5.text())
 
-        if self.ui.checkBox_2.isChecked():
-            selected_8_1anamn_2.append(self.ui.checkBox_2.text())
+        # if self.ui.checkBox_2.isChecked():
+        #     selected_8_1anamn_2.append(self.ui.checkBox_2.text())
 
-        if self.ui.checkBox_6.isChecked():
-            selected_8_1anamn_2.append(self.ui.checkBox_6.text())
+        # if self.ui.checkBox_6.isChecked():
+        #     selected_8_1anamn_2.append(self.ui.checkBox_6.text())
 
-        if self.ui.checkBox_8.isChecked():
-            selected_8_1anamn_2.append(self.ui.checkBox_8.text())
+        # if self.ui.checkBox_8.isChecked():
+        #     selected_8_1anamn_2.append(self.ui.checkBox_8.text())
 
-        create_pdf("result.pdf", selected)
+        create_pdf("result.pdf")
 
 
     ########################    PDF File
@@ -1024,7 +1018,7 @@ class Widget(QWidget):
 
 
         # Попробовать разные индексы камер
-        for camera_index in range(5):
+        for camera_index in range(4):
             self.camera = cv2.VideoCapture(camera_index)
             if self.camera.isOpened():
                 print(f"Камера {camera_index} успешно открыта")
@@ -1084,13 +1078,17 @@ class Widget(QWidget):
                 print("Не удалось прочитать кадр в update_frame")
                 return
 
-            rgb_image = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+            rotated_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+            rotated_frame = cv2.rotate(rotated_frame, cv2.ROTATE_90_COUNTERCLOCKWISE)
 
-            h, w, ch = rgb_image.shape
+            cv2.ROTATE_90_COUNTERCLOCKWISE # Поворот на 90° против
+
+
+            h, w, ch = rotated_frame.shape
             bytes_per_line = ch * w
 
             # ВАЖНО: .copy() чтобы Qt не использовала освобождённый буфер
-            qt_image = QImage(rgb_image.data, w, h, bytes_per_line, QImage.Format_RGB888).copy()
+            qt_image = QImage(rotated_frame.data, w, h, bytes_per_line, QImage.Format_RGB888).copy()
             pixmap = QPixmap.fromImage(qt_image)
 
 
@@ -1112,11 +1110,6 @@ class Widget(QWidget):
 
             self.ui.label_181.setStyleSheet("background: transparent;")
             self.ui.label_181.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
-
-
-
-
-
 
             # self.ui.label_181.setPixmap(
             #     pixmap.scaled(
@@ -1161,6 +1154,11 @@ class Widget(QWidget):
             self.take_photo()
         else:
             print("Button considered NOT pressed.")
+
+
+
+
+
 
 
     def take_photo(self):
@@ -1208,10 +1206,12 @@ class Widget(QWidget):
                 self.ui.label_17.height(),
                 Qt.AspectRatioMode.KeepAspectRatio
             )
+            pixmap = self.circular_pixmap(pixmap)
+
             self.ui.label_17.setPixmap(pixmap)
             self.ui.label_27.setPixmap(pixmap)
             self.ui.label_67.setPixmap(pixmap)
-            self.ui.label_74.setPixmap(pixmap)
+            #self.ui.label_74.setPixmap(pixmap)
 
 
 

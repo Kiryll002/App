@@ -2311,6 +2311,22 @@ QPushButton::pressed{
                     </layout>
                    </item>
                    <item>
+                    <spacer name="horizontalSpacer_11">
+                     <property name="orientation">
+                      <enum>Qt::Orientation::Horizontal</enum>
+                     </property>
+                     <property name="sizeType">
+                      <enum>QSizePolicy::Policy::Fixed</enum>
+                     </property>
+                     <property name="sizeHint" stdset="0">
+                      <size>
+                       <width>32</width>
+                       <height>20</height>
+                      </size>
+                     </property>
+                    </spacer>
+                   </item>
+                   <item>
                     <widget class="QFrame" name="frame_8">
                      <property name="styleSheet">
                       <string notr="true">background-color: rgba(191, 64, 64, 0);</string>
@@ -2592,7 +2608,7 @@ border-color: 3px white;</string>
                          <widget class="QFrame" name="frame_69">
                           <property name="minimumSize">
                            <size>
-                            <width>350</width>
+                            <width>346</width>
                             <height>0</height>
                            </size>
                           </property>
@@ -2610,7 +2626,7 @@ border-color: 3px white;</string>
                             <widget class="QComboBox" name="sex_Box">
                              <property name="minimumSize">
                               <size>
-                               <width>0</width>
+                               <width>338</width>
                                <height>70</height>
                               </size>
                              </property>
@@ -2784,7 +2800,7 @@ border-color: 3px white;</string>
                      <property name="font">
                       <font>
                        <family>DejaVu Sans</family>
-                       <pointsize>33</pointsize>
+                       <pointsize>25</pointsize>
                       </font>
                      </property>
                      <property name="styleSheet">
@@ -2818,6 +2834,19 @@ QPushButton::pressed{
                      </property>
                     </widget>
                    </item>
+                   <item>
+                    <spacer name="horizontalSpacer_12">
+                     <property name="orientation">
+                      <enum>Qt::Orientation::Horizontal</enum>
+                     </property>
+                     <property name="sizeHint" stdset="0">
+                      <size>
+                       <width>70</width>
+                       <height>20</height>
+                      </size>
+                     </property>
+                    </spacer>
+                   </item>
                    <item alignment="Qt::AlignmentFlag::AlignHCenter">
                     <widget class="QPushButton" name="Button_save_pacient">
                      <property name="minimumSize">
@@ -2835,7 +2864,7 @@ QPushButton::pressed{
                      <property name="font">
                       <font>
                        <family>DejaVu Sans</family>
-                       <pointsize>33</pointsize>
+                       <pointsize>25</pointsize>
                       </font>
                      </property>
                      <property name="styleSheet">
@@ -4601,7 +4630,7 @@ QPushButton::pressed{
                <property name="maximumSize">
                 <size>
                  <width>16777215</width>
-                 <height>350</height>
+                 <height>600</height>
                 </size>
                </property>
                <property name="styleSheet">
@@ -4639,7 +4668,7 @@ QPushButton::pressed{
                    <string/>
                   </property>
                   <property name="pixmap">
-                   <pixmap>src/images/unnamed.jpg</pixmap>
+                   <pixmap>../../skin_cancer_recognition/result.jpg</pixmap>
                   </property>
                  </widget>
                 </item>
@@ -4812,7 +4841,7 @@ li.checked::marker { content: &quot;\2612&quot;; }
                <property name="maximumSize">
                 <size>
                  <width>16777215</width>
-                 <height>300</height>
+                 <height>252</height>
                 </size>
                </property>
                <property name="styleSheet">
@@ -4890,7 +4919,7 @@ border-color: rgba(30, 70, 91, 0);</string>
                      <property name="minimumSize">
                       <size>
                        <width>0</width>
-                       <height>150</height>
+                       <height>100</height>
                       </size>
                      </property>
                      <property name="maximumSize">
@@ -4949,7 +4978,7 @@ QPushButton::pressed{
                      <property name="minimumSize">
                       <size>
                        <width>0</width>
-                       <height>150</height>
+                       <height>100</height>
                       </size>
                      </property>
                      <property name="maximumSize">
@@ -12284,18 +12313,18 @@ QPushButton::pressed{
                       <enum>QFrame::Shadow::Raised</enum>
                      </property>
                      <layout class="QVBoxLayout" name="verticalLayout_33">
-                      <item alignment="Qt::AlignmentFlag::AlignHCenter">
+                      <item alignment="Qt::AlignmentFlag::AlignHCenter|Qt::AlignmentFlag::AlignVCenter">
                        <widget class="QLabel" name="label_17">
                         <property name="minimumSize">
                          <size>
-                          <width>400</width>
-                          <height>400</height>
+                          <width>700</width>
+                          <height>600</height>
                          </size>
                         </property>
                         <property name="maximumSize">
                          <size>
-                          <width>600</width>
-                          <height>400</height>
+                          <width>700</width>
+                          <height>600</height>
                          </size>
                         </property>
                         <property name="sizeIncrement">
@@ -15419,7 +15448,7 @@ QPushButton::pressed{
                            <property name="maximumSize">
                             <size>
                              <width>500</width>
-                             <height>400</height>
+                             <height>500</height>
                             </size>
                            </property>
                            <property name="styleSheet">
@@ -15461,7 +15490,7 @@ QPushButton::pressed{
                         <property name="maximumSize">
                          <size>
                           <width>16777215</width>
-                          <height>100</height>
+                          <height>70</height>
                          </size>
                         </property>
                         <property name="frameShape">
@@ -15991,7 +16020,7 @@ border-radius: 10px;
                       <string notr="true">color: rgb(255, 255, 255);</string>
                      </property>
                      <property name="text">
-                      <string>Нос, изображение 1</string>
+                      <string/>
                      </property>
                     </widget>
                    </item>

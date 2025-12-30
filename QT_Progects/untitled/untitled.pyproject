@@ -3,7 +3,7 @@
         "widget.py",
         "form.ui",
         "images.qrc",
-        "PDF.py",
+        "pdf.py",
         "ButtonReader.py"
     ]
 }

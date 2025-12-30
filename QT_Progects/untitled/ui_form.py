@@ -1286,6 +1286,10 @@ class Ui_Widget(object):
 
         self.horizontalLayout_40.addLayout(self.horizontalLayout_32)
 
+        self.horizontalSpacer_11 = QSpacerItem(32, 20, QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Minimum)
+
+        self.horizontalLayout_40.addItem(self.horizontalSpacer_11)
+
         self.frame_8 = QFrame(self.frame_6)
         self.frame_8.setObjectName(u"frame_8")
         self.frame_8.setStyleSheet(u"background-color: rgba(191, 64, 64, 0);")
@@ -1438,7 +1442,7 @@ class Ui_Widget(object):
         self.horizontalLayout_38.setObjectName(u"horizontalLayout_38")
         self.frame_69 = QFrame(self.frame_8)
         self.frame_69.setObjectName(u"frame_69")
-        self.frame_69.setMinimumSize(QSize(350, 0))
+        self.frame_69.setMinimumSize(QSize(346, 0))
         self.frame_69.setStyleSheet(u"background-color: rgba(191, 64, 64, 0);")
         self.frame_69.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_69.setFrameShadow(QFrame.Shadow.Raised)
@@ -1448,7 +1452,7 @@ class Ui_Widget(object):
         self.sex_Box.addItem("")
         self.sex_Box.addItem("")
         self.sex_Box.setObjectName(u"sex_Box")
-        self.sex_Box.setMinimumSize(QSize(0, 70))
+        self.sex_Box.setMinimumSize(QSize(338, 70))
         self.sex_Box.setFont(font10)
         self.sex_Box.setStyleSheet(u"QComboBox {\n"
 "background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(0, 38, 255, 255), stop:1 rgba(0, 15, 135, 255));\n"
@@ -1544,7 +1548,10 @@ class Ui_Widget(object):
         self.push_backButton_2 = QPushButton(self.frame_5)
         self.push_backButton_2.setObjectName(u"push_backButton_2")
         self.push_backButton_2.setMinimumSize(QSize(300, 70))
-        self.push_backButton_2.setFont(font15)
+        font16 = QFont()
+        font16.setFamilies([u"DejaVu Sans"])
+        font16.setPointSize(25)
+        self.push_backButton_2.setFont(font16)
         self.push_backButton_2.setStyleSheet(u"QPushButton{\n"
 "	background-color: qlineargradient(spread:pad, x1:0.27, y1:0, x2:0.58, y2:1, stop:0 rgba(255, 178, 102, 255), stop:1 rgba(82, 64, 0, 255));\n"
 "	color: rgb(255, 255, 255);\n"
@@ -1573,11 +1580,15 @@ class Ui_Widget(object):
 
         self.horizontalLayout_33.addWidget(self.push_backButton_2, 0, Qt.AlignmentFlag.AlignHCenter)
 
+        self.horizontalSpacer_12 = QSpacerItem(70, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.horizontalLayout_33.addItem(self.horizontalSpacer_12)
+
         self.Button_save_pacient = QPushButton(self.frame_5)
         self.Button_save_pacient.setObjectName(u"Button_save_pacient")
         self.Button_save_pacient.setMinimumSize(QSize(300, 70))
         self.Button_save_pacient.setMaximumSize(QSize(500, 70))
-        self.Button_save_pacient.setFont(font15)
+        self.Button_save_pacient.setFont(font16)
         self.Button_save_pacient.setStyleSheet(u"QPushButton{\n"
 "	\n"
 "	background-color: qlineargradient(spread:pad, x1:0.5, y1:0.00568182, x2:0.51, y2:1, stop:0 rgba(32, 247, 2, 255), stop:1 rgba(12, 92, 0, 255));\n"
@@ -1636,9 +1647,9 @@ class Ui_Widget(object):
         self.verticalLayout_121.setObjectName(u"verticalLayout_121")
         self.label_57 = QLabel(self.frame_13)
         self.label_57.setObjectName(u"label_57")
-        font16 = QFont()
-        font16.setPointSize(50)
-        self.label_57.setFont(font16)
+        font17 = QFont()
+        font17.setPointSize(50)
+        self.label_57.setFont(font17)
 
         self.verticalLayout_121.addWidget(self.label_57, 0, Qt.AlignmentFlag.AlignHCenter)
 
@@ -1662,16 +1673,16 @@ class Ui_Widget(object):
         self.checkBox_4.setObjectName(u"checkBox_4")
         self.checkBox_4.setMinimumSize(QSize(500, 100))
         self.checkBox_4.setMaximumSize(QSize(550, 16777215))
-        font17 = QFont()
-        font17.setPointSize(18)
-        font17.setBold(False)
-        font17.setItalic(False)
-        font17.setUnderline(False)
-        font17.setStrikeOut(False)
-        font17.setKerning(True)
-        font17.setStyleStrategy(QFont.PreferDefault)
-        font17.setHintingPreference(QFont.PreferDefaultHinting)
-        self.checkBox_4.setFont(font17)
+        font18 = QFont()
+        font18.setPointSize(18)
+        font18.setBold(False)
+        font18.setItalic(False)
+        font18.setUnderline(False)
+        font18.setStrikeOut(False)
+        font18.setKerning(True)
+        font18.setStyleStrategy(QFont.PreferDefault)
+        font18.setHintingPreference(QFont.PreferDefaultHinting)
+        self.checkBox_4.setFont(font18)
         self.checkBox_4.setMouseTracking(True)
         self.checkBox_4.setTabletTracking(False)
         self.checkBox_4.setFocusPolicy(Qt.FocusPolicy.NoFocus)
@@ -1740,9 +1751,9 @@ class Ui_Widget(object):
         self.checkBox_5.setObjectName(u"checkBox_5")
         self.checkBox_5.setMinimumSize(QSize(500, 100))
         self.checkBox_5.setMaximumSize(QSize(600, 16777215))
-        font18 = QFont()
-        font18.setPointSize(18)
-        self.checkBox_5.setFont(font18)
+        font19 = QFont()
+        font19.setPointSize(18)
+        self.checkBox_5.setFont(font19)
         self.checkBox_5.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -1804,7 +1815,7 @@ class Ui_Widget(object):
         self.checkBox_6.setObjectName(u"checkBox_6")
         self.checkBox_6.setMinimumSize(QSize(500, 100))
         self.checkBox_6.setMaximumSize(QSize(500, 16777215))
-        self.checkBox_6.setFont(font18)
+        self.checkBox_6.setFont(font19)
         self.checkBox_6.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -1876,7 +1887,7 @@ class Ui_Widget(object):
         self.checkBox_7.setObjectName(u"checkBox_7")
         self.checkBox_7.setMinimumSize(QSize(500, 100))
         self.checkBox_7.setMaximumSize(QSize(500, 16777215))
-        self.checkBox_7.setFont(font18)
+        self.checkBox_7.setFont(font19)
         self.checkBox_7.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -1938,7 +1949,7 @@ class Ui_Widget(object):
         self.checkBox_2.setObjectName(u"checkBox_2")
         self.checkBox_2.setMinimumSize(QSize(500, 100))
         self.checkBox_2.setMaximumSize(QSize(500, 16777215))
-        self.checkBox_2.setFont(font18)
+        self.checkBox_2.setFont(font19)
         self.checkBox_2.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2002,7 +2013,7 @@ class Ui_Widget(object):
         self.checkBox_8.setObjectName(u"checkBox_8")
         self.checkBox_8.setMinimumSize(QSize(500, 100))
         self.checkBox_8.setMaximumSize(QSize(500, 16777215))
-        self.checkBox_8.setFont(font18)
+        self.checkBox_8.setFont(font19)
         self.checkBox_8.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2164,9 +2175,9 @@ class Ui_Widget(object):
         self.frame_135.setObjectName(u"frame_135")
         self.frame_135.setMinimumSize(QSize(0, 150))
         self.frame_135.setMaximumSize(QSize(16777215, 100))
-        font19 = QFont()
-        font19.setWeight(QFont.Thin)
-        self.frame_135.setFont(font19)
+        font20 = QFont()
+        font20.setWeight(QFont.Thin)
+        self.frame_135.setFont(font20)
         self.frame_135.setStyleSheet(u"background-color: rgba(30, 70, 91, 0);")
         self.frame_135.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_135.setFrameShadow(QFrame.Shadow.Raised)
@@ -2174,9 +2185,9 @@ class Ui_Widget(object):
         self.verticalLayout_125.setObjectName(u"verticalLayout_125")
         self.label_58 = QLabel(self.frame_135)
         self.label_58.setObjectName(u"label_58")
-        font20 = QFont()
-        font20.setPointSize(40)
-        self.label_58.setFont(font20)
+        font21 = QFont()
+        font21.setPointSize(40)
+        self.label_58.setFont(font21)
 
         self.verticalLayout_125.addWidget(self.label_58, 0, Qt.AlignmentFlag.AlignHCenter)
 
@@ -2200,9 +2211,9 @@ class Ui_Widget(object):
         self.checkBox_18 = QCheckBox(self.frame_137)
         self.checkBox_18.setObjectName(u"checkBox_18")
         self.checkBox_18.setMinimumSize(QSize(600, 100))
-        font21 = QFont()
-        font21.setPointSize(17)
-        self.checkBox_18.setFont(font21)
+        font22 = QFont()
+        font22.setPointSize(17)
+        self.checkBox_18.setFont(font22)
         self.checkBox_18.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2263,7 +2274,7 @@ class Ui_Widget(object):
         self.checkBox_17 = QCheckBox(self.frame_137)
         self.checkBox_17.setObjectName(u"checkBox_17")
         self.checkBox_17.setMinimumSize(QSize(600, 100))
-        self.checkBox_17.setFont(font21)
+        self.checkBox_17.setFont(font22)
         self.checkBox_17.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2324,7 +2335,7 @@ class Ui_Widget(object):
         self.checkBox_16 = QCheckBox(self.frame_137)
         self.checkBox_16.setObjectName(u"checkBox_16")
         self.checkBox_16.setMinimumSize(QSize(600, 100))
-        self.checkBox_16.setFont(font21)
+        self.checkBox_16.setFont(font22)
         self.checkBox_16.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2385,7 +2396,7 @@ class Ui_Widget(object):
         self.checkBox_9 = QCheckBox(self.frame_137)
         self.checkBox_9.setObjectName(u"checkBox_9")
         self.checkBox_9.setMinimumSize(QSize(600, 100))
-        self.checkBox_9.setFont(font21)
+        self.checkBox_9.setFont(font22)
         self.checkBox_9.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2446,7 +2457,7 @@ class Ui_Widget(object):
         self.checkBox_10 = QCheckBox(self.frame_137)
         self.checkBox_10.setObjectName(u"checkBox_10")
         self.checkBox_10.setMinimumSize(QSize(600, 100))
-        self.checkBox_10.setFont(font21)
+        self.checkBox_10.setFont(font22)
         self.checkBox_10.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2517,7 +2528,7 @@ class Ui_Widget(object):
         self.checkBox_14 = QCheckBox(self.frame_138)
         self.checkBox_14.setObjectName(u"checkBox_14")
         self.checkBox_14.setMinimumSize(QSize(650, 100))
-        self.checkBox_14.setFont(font21)
+        self.checkBox_14.setFont(font22)
         self.checkBox_14.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2578,7 +2589,7 @@ class Ui_Widget(object):
         self.checkBox_12 = QCheckBox(self.frame_138)
         self.checkBox_12.setObjectName(u"checkBox_12")
         self.checkBox_12.setMinimumSize(QSize(650, 100))
-        self.checkBox_12.setFont(font21)
+        self.checkBox_12.setFont(font22)
         self.checkBox_12.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2639,7 +2650,7 @@ class Ui_Widget(object):
         self.checkBox_15 = QCheckBox(self.frame_138)
         self.checkBox_15.setObjectName(u"checkBox_15")
         self.checkBox_15.setMinimumSize(QSize(650, 100))
-        self.checkBox_15.setFont(font21)
+        self.checkBox_15.setFont(font22)
         self.checkBox_15.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2700,7 +2711,7 @@ class Ui_Widget(object):
         self.checkBox_11 = QCheckBox(self.frame_138)
         self.checkBox_11.setObjectName(u"checkBox_11")
         self.checkBox_11.setMinimumSize(QSize(650, 100))
-        self.checkBox_11.setFont(font21)
+        self.checkBox_11.setFont(font22)
         self.checkBox_11.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2761,7 +2772,7 @@ class Ui_Widget(object):
         self.checkBox_13 = QCheckBox(self.frame_138)
         self.checkBox_13.setObjectName(u"checkBox_13")
         self.checkBox_13.setMinimumSize(QSize(650, 100))
-        self.checkBox_13.setFont(font21)
+        self.checkBox_13.setFont(font22)
         self.checkBox_13.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -2926,9 +2937,9 @@ class Ui_Widget(object):
         self.verticalLayout_130.setObjectName(u"verticalLayout_130")
         self.label_59 = QLabel(self.frame_140)
         self.label_59.setObjectName(u"label_59")
-        font22 = QFont()
-        font22.setPointSize(35)
-        self.label_59.setFont(font22)
+        font23 = QFont()
+        font23.setPointSize(35)
+        self.label_59.setFont(font23)
         self.label_59.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_130.addWidget(self.label_59, 0, Qt.AlignmentFlag.AlignHCenter)
@@ -2938,7 +2949,7 @@ class Ui_Widget(object):
 
         self.frame_142 = QFrame(self._9_1regist)
         self.frame_142.setObjectName(u"frame_142")
-        self.frame_142.setMaximumSize(QSize(16777215, 350))
+        self.frame_142.setMaximumSize(QSize(16777215, 600))
         self.frame_142.setStyleSheet(u"")
         self.frame_142.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_142.setFrameShadow(QFrame.Shadow.Raised)
@@ -2951,7 +2962,7 @@ class Ui_Widget(object):
         self.label_74 = QLabel(self.frame_142)
         self.label_74.setObjectName(u"label_74")
         self.label_74.setStyleSheet(u"border-color: rgba(30, 70, 91, 0);")
-        self.label_74.setPixmap(QPixmap(u"src/images/unnamed.jpg"))
+        self.label_74.setPixmap(QPixmap(u"../../skin_cancer_recognition/result.jpg"))
 
         self.horizontalLayout_43.addWidget(self.label_74)
 
@@ -3037,7 +3048,7 @@ class Ui_Widget(object):
 
         self.frame_143 = QFrame(self._9_1regist)
         self.frame_143.setObjectName(u"frame_143")
-        self.frame_143.setMaximumSize(QSize(16777215, 300))
+        self.frame_143.setMaximumSize(QSize(16777215, 252))
         self.frame_143.setStyleSheet(u"QFrame {\n"
 "	background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(0, 38, 255, 255), stop:1 					rgba(0, 15, 135, 255));\n"
 "background-color: rgb(30, 70, 91);\n"
@@ -3065,7 +3076,7 @@ class Ui_Widget(object):
         self.verticalLayout_131.setObjectName(u"verticalLayout_131")
         self.label_60 = QLabel(self.frame_141)
         self.label_60.setObjectName(u"label_60")
-        self.label_60.setFont(font22)
+        self.label_60.setFont(font23)
         self.label_60.setStyleSheet(u"border-color: rgba(30, 70, 91, 0);")
 
         self.verticalLayout_131.addWidget(self.label_60, 0, Qt.AlignmentFlag.AlignHCenter)
@@ -3082,9 +3093,9 @@ class Ui_Widget(object):
         self.horizontalLayout_50.setObjectName(u"horizontalLayout_50")
         self.pushButton_11 = QPushButton(self.frame_144)
         self.pushButton_11.setObjectName(u"pushButton_11")
-        self.pushButton_11.setMinimumSize(QSize(0, 150))
+        self.pushButton_11.setMinimumSize(QSize(0, 100))
         self.pushButton_11.setMaximumSize(QSize(500, 16777215))
-        self.pushButton_11.setFont(font22)
+        self.pushButton_11.setFont(font23)
         self.pushButton_11.setStyleSheet(u"QPushButton{\n"
 "	\n"
 "	background-color: qlineargradient(spread:pad, x1:0.5, y1:0.00568182, x2:0.51, y2:1, stop:0 rgba(32, 247, 2, 255), stop:1 rgba(12, 92, 0, 255));\n"
@@ -3124,9 +3135,9 @@ class Ui_Widget(object):
 
         self.pushButton_13 = QPushButton(self.frame_144)
         self.pushButton_13.setObjectName(u"pushButton_13")
-        self.pushButton_13.setMinimumSize(QSize(0, 150))
+        self.pushButton_13.setMinimumSize(QSize(0, 100))
         self.pushButton_13.setMaximumSize(QSize(500, 16777215))
-        self.pushButton_13.setFont(font22)
+        self.pushButton_13.setFont(font23)
         self.pushButton_13.setStyleSheet(u"QPushButton{\n"
 "	\n"
 "	background-color: qlineargradient(spread:pad, x1:0.5, y1:0.00568182, x2:0.51, y2:1, stop:0 rgba(32, 247, 2, 255), stop:1 rgba(12, 92, 0, 255));\n"
@@ -3178,9 +3189,9 @@ class Ui_Widget(object):
         self.frame_145 = QFrame(self._9_2nevus)
         self.frame_145.setObjectName(u"frame_145")
         self.frame_145.setMaximumSize(QSize(16777215, 100))
-        font23 = QFont()
-        font23.setPointSize(13)
-        self.frame_145.setFont(font23)
+        font24 = QFont()
+        font24.setPointSize(13)
+        self.frame_145.setFont(font24)
         self.frame_145.setStyleSheet(u"background-color: rgba(30, 70, 91, 0);")
         self.frame_145.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_145.setFrameShadow(QFrame.Shadow.Raised)
@@ -3188,9 +3199,9 @@ class Ui_Widget(object):
         self.verticalLayout_134.setObjectName(u"verticalLayout_134")
         self.label_76 = QLabel(self.frame_145)
         self.label_76.setObjectName(u"label_76")
-        font24 = QFont()
-        font24.setPointSize(45)
-        self.label_76.setFont(font24)
+        font25 = QFont()
+        font25.setPointSize(45)
+        self.label_76.setFont(font25)
 
         self.verticalLayout_134.addWidget(self.label_76, 0, Qt.AlignmentFlag.AlignHCenter)
 
@@ -3854,10 +3865,10 @@ class Ui_Widget(object):
         self.push_backButton_19.setSizePolicy(sizePolicy1)
         self.push_backButton_19.setMinimumSize(QSize(450, 70))
         self.push_backButton_19.setMaximumSize(QSize(550, 100))
-        font25 = QFont()
-        font25.setFamilies([u"DejaVu Sans"])
-        font25.setPointSize(30)
-        self.push_backButton_19.setFont(font25)
+        font26 = QFont()
+        font26.setFamilies([u"DejaVu Sans"])
+        font26.setPointSize(30)
+        self.push_backButton_19.setFont(font26)
         self.push_backButton_19.setStyleSheet(u"QPushButton{\n"
 "	background-color: qlineargradient(spread:pad, x1:0.27, y1:0, x2:0.58, y2:1, stop:0 rgba(255, 178, 102, 255), stop:1 rgba(82, 64, 0, 255));\n"
 "	color: rgb(255, 255, 255);\n"
@@ -3892,7 +3903,7 @@ class Ui_Widget(object):
         self.pushButton_15.setSizePolicy(sizePolicy1)
         self.pushButton_15.setMinimumSize(QSize(450, 70))
         self.pushButton_15.setMaximumSize(QSize(550, 100))
-        self.pushButton_15.setFont(font25)
+        self.pushButton_15.setFont(font26)
         self.pushButton_15.setStyleSheet(u"QPushButton{\n"
 "	\n"
 "	background-color: qlineargradient(spread:pad, x1:0.5, y1:0.00568182, x2:0.51, y2:1, stop:0 rgba(32, 247, 2, 255), stop:1 rgba(12, 92, 0, 255));\n"
@@ -3948,7 +3959,7 @@ class Ui_Widget(object):
         self.horizontalLayout_44.setObjectName(u"horizontalLayout_44")
         self.label_103 = QLabel(self.frame_72)
         self.label_103.setObjectName(u"label_103")
-        self.label_103.setFont(font24)
+        self.label_103.setFont(font25)
 
         self.horizontalLayout_44.addWidget(self.label_103, 0, Qt.AlignmentFlag.AlignHCenter)
 
@@ -3972,9 +3983,9 @@ class Ui_Widget(object):
         self.checkBox_43 = QCheckBox(self.frame_79)
         self.checkBox_43.setObjectName(u"checkBox_43")
         self.checkBox_43.setMinimumSize(QSize(650, 100))
-        font26 = QFont()
-        font26.setPointSize(16)
-        self.checkBox_43.setFont(font26)
+        font27 = QFont()
+        font27.setPointSize(16)
+        self.checkBox_43.setFont(font27)
         self.checkBox_43.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -4035,7 +4046,7 @@ class Ui_Widget(object):
         self.checkBox_40 = QCheckBox(self.frame_79)
         self.checkBox_40.setObjectName(u"checkBox_40")
         self.checkBox_40.setMinimumSize(QSize(650, 100))
-        self.checkBox_40.setFont(font26)
+        self.checkBox_40.setFont(font27)
         self.checkBox_40.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -4096,7 +4107,7 @@ class Ui_Widget(object):
         self.checkBox_38 = QCheckBox(self.frame_79)
         self.checkBox_38.setObjectName(u"checkBox_38")
         self.checkBox_38.setMinimumSize(QSize(650, 100))
-        self.checkBox_38.setFont(font26)
+        self.checkBox_38.setFont(font27)
         self.checkBox_38.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -4167,7 +4178,7 @@ class Ui_Widget(object):
         self.checkBox_41 = QCheckBox(self.frame_81)
         self.checkBox_41.setObjectName(u"checkBox_41")
         self.checkBox_41.setMinimumSize(QSize(550, 100))
-        self.checkBox_41.setFont(font26)
+        self.checkBox_41.setFont(font27)
         self.checkBox_41.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -4228,7 +4239,7 @@ class Ui_Widget(object):
         self.checkBox_39 = QCheckBox(self.frame_81)
         self.checkBox_39.setObjectName(u"checkBox_39")
         self.checkBox_39.setMinimumSize(QSize(550, 100))
-        self.checkBox_39.setFont(font26)
+        self.checkBox_39.setFont(font27)
         self.checkBox_39.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -4289,7 +4300,7 @@ class Ui_Widget(object):
         self.checkBox_37 = QCheckBox(self.frame_81)
         self.checkBox_37.setObjectName(u"checkBox_37")
         self.checkBox_37.setMinimumSize(QSize(550, 100))
-        self.checkBox_37.setFont(font26)
+        self.checkBox_37.setFont(font27)
         self.checkBox_37.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -4364,7 +4375,7 @@ class Ui_Widget(object):
         self.checkBox_42 = QCheckBox(self.frame_85)
         self.checkBox_42.setObjectName(u"checkBox_42")
         self.checkBox_42.setMinimumSize(QSize(900, 100))
-        self.checkBox_42.setFont(font26)
+        self.checkBox_42.setFont(font27)
         self.checkBox_42.setStyleSheet(u"QCheckBox {\n"
 "    spacing: 30px;\n"
 "\n"
@@ -4439,7 +4450,7 @@ class Ui_Widget(object):
         self.push_backButton_20.setSizePolicy(sizePolicy1)
         self.push_backButton_20.setMinimumSize(QSize(450, 70))
         self.push_backButton_20.setMaximumSize(QSize(550, 100))
-        self.push_backButton_20.setFont(font25)
+        self.push_backButton_20.setFont(font26)
         self.push_backButton_20.setStyleSheet(u"QPushButton{\n"
 "	background-color: qlineargradient(spread:pad, x1:0.27, y1:0, x2:0.58, y2:1, stop:0 rgba(255, 178, 102, 255), stop:1 rgba(82, 64, 0, 255));\n"
 "	color: rgb(255, 255, 255);\n"
@@ -4474,7 +4485,7 @@ class Ui_Widget(object):
         self.pushButton_18.setSizePolicy(sizePolicy1)
         self.pushButton_18.setMinimumSize(QSize(450, 70))
         self.pushButton_18.setMaximumSize(QSize(550, 100))
-        self.pushButton_18.setFont(font25)
+        self.pushButton_18.setFont(font26)
         self.pushButton_18.setStyleSheet(u"QPushButton{\n"
 "	\n"
 "	background-color: qlineargradient(spread:pad, x1:0.5, y1:0.00568182, x2:0.51, y2:1, stop:0 rgba(32, 247, 2, 255), stop:1 rgba(12, 92, 0, 255));\n"
@@ -4576,10 +4587,7 @@ class Ui_Widget(object):
         self.pushButton_head = QPushButton(self.frame_2)
         self.pushButton_head.setObjectName(u"pushButton_head")
         self.pushButton_head.setMinimumSize(QSize(300, 70))
-        font27 = QFont()
-        font27.setFamilies([u"DejaVu Sans"])
-        font27.setPointSize(25)
-        self.pushButton_head.setFont(font27)
+        self.pushButton_head.setFont(font16)
         self.pushButton_head.setStyleSheet(u"QPushButton{\n"
 "	background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:1, stop:0 rgba(0, 38, 255, 255), stop:1 					rgba(0, 15, 135, 255));\n"
 "background-color: rgb(30, 70, 91);\n"
@@ -5035,7 +5043,7 @@ class Ui_Widget(object):
         self.verticalLayout_146.setObjectName(u"verticalLayout_146")
         self.label_83 = QLabel(self.frame_168)
         self.label_83.setObjectName(u"label_83")
-        self.label_83.setFont(font27)
+        self.label_83.setFont(font16)
         self.label_83.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_146.addWidget(self.label_83, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -5081,7 +5089,7 @@ class Ui_Widget(object):
         self.label_85 = QLabel(self.frame_171)
         self.label_85.setObjectName(u"label_85")
         self.label_85.setMaximumSize(QSize(16777215, 70))
-        self.label_85.setFont(font27)
+        self.label_85.setFont(font16)
         self.label_85.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_148.addWidget(self.label_85, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -5450,7 +5458,7 @@ class Ui_Widget(object):
         self.verticalLayout_151.setObjectName(u"verticalLayout_151")
         self.label_86 = QLabel(self.frame_175)
         self.label_86.setObjectName(u"label_86")
-        self.label_86.setFont(font27)
+        self.label_86.setFont(font16)
         self.label_86.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_151.addWidget(self.label_86, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -5496,7 +5504,7 @@ class Ui_Widget(object):
         self.label_88 = QLabel(self.frame_178)
         self.label_88.setObjectName(u"label_88")
         self.label_88.setMaximumSize(QSize(16777215, 70))
-        self.label_88.setFont(font27)
+        self.label_88.setFont(font16)
         self.label_88.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_153.addWidget(self.label_88, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -5815,7 +5823,7 @@ class Ui_Widget(object):
         self.verticalLayout_156.setObjectName(u"verticalLayout_156")
         self.label_89 = QLabel(self.frame_182)
         self.label_89.setObjectName(u"label_89")
-        self.label_89.setFont(font27)
+        self.label_89.setFont(font16)
         self.label_89.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_156.addWidget(self.label_89, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -5861,7 +5869,7 @@ class Ui_Widget(object):
         self.label_91 = QLabel(self.frame_185)
         self.label_91.setObjectName(u"label_91")
         self.label_91.setMaximumSize(QSize(16777215, 70))
-        self.label_91.setFont(font27)
+        self.label_91.setFont(font16)
         self.label_91.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_158.addWidget(self.label_91, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -6101,7 +6109,7 @@ class Ui_Widget(object):
         self.verticalLayout_161.setObjectName(u"verticalLayout_161")
         self.label_92 = QLabel(self.frame_189)
         self.label_92.setObjectName(u"label_92")
-        self.label_92.setFont(font27)
+        self.label_92.setFont(font16)
         self.label_92.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_161.addWidget(self.label_92, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -6148,7 +6156,7 @@ class Ui_Widget(object):
         self.label_94 = QLabel(self.frame_192)
         self.label_94.setObjectName(u"label_94")
         self.label_94.setMaximumSize(QSize(16777215, 70))
-        self.label_94.setFont(font27)
+        self.label_94.setFont(font16)
         self.label_94.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_163.addWidget(self.label_94, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -6391,7 +6399,7 @@ class Ui_Widget(object):
         self.verticalLayout_166.setObjectName(u"verticalLayout_166")
         self.label_95 = QLabel(self.frame_196)
         self.label_95.setObjectName(u"label_95")
-        self.label_95.setFont(font27)
+        self.label_95.setFont(font16)
         self.label_95.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_166.addWidget(self.label_95, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -6437,7 +6445,7 @@ class Ui_Widget(object):
         self.label_97 = QLabel(self.frame_199)
         self.label_97.setObjectName(u"label_97")
         self.label_97.setMaximumSize(QSize(16777215, 70))
-        self.label_97.setFont(font27)
+        self.label_97.setFont(font16)
         self.label_97.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_168.addWidget(self.label_97, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -6743,7 +6751,7 @@ class Ui_Widget(object):
         self.verticalLayout_18.setObjectName(u"verticalLayout_18")
         self.label_6 = QLabel(self.frame_16)
         self.label_6.setObjectName(u"label_6")
-        self.label_6.setFont(font27)
+        self.label_6.setFont(font16)
         self.label_6.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_18.addWidget(self.label_6, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -6789,7 +6797,7 @@ class Ui_Widget(object):
         self.label_7 = QLabel(self.frame_18)
         self.label_7.setObjectName(u"label_7")
         self.label_7.setMaximumSize(QSize(16777215, 70))
-        self.label_7.setFont(font27)
+        self.label_7.setFont(font16)
         self.label_7.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_20.addWidget(self.label_7, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -7283,7 +7291,7 @@ class Ui_Widget(object):
         self.verticalLayout_141.setObjectName(u"verticalLayout_141")
         self.label_80 = QLabel(self.frame_161)
         self.label_80.setObjectName(u"label_80")
-        self.label_80.setFont(font27)
+        self.label_80.setFont(font16)
         self.label_80.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_141.addWidget(self.label_80, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -7329,7 +7337,7 @@ class Ui_Widget(object):
         self.label_82 = QLabel(self.frame_164)
         self.label_82.setObjectName(u"label_82")
         self.label_82.setMaximumSize(QSize(16777215, 70))
-        self.label_82.setFont(font27)
+        self.label_82.setFont(font16)
         self.label_82.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_143.addWidget(self.label_82, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -7803,7 +7811,7 @@ class Ui_Widget(object):
         self.verticalLayout_34.setObjectName(u"verticalLayout_34")
         self.label_16 = QLabel(self.frame_33)
         self.label_16.setObjectName(u"label_16")
-        self.label_16.setFont(font27)
+        self.label_16.setFont(font16)
         self.label_16.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_34.addWidget(self.label_16, 0, Qt.AlignmentFlag.AlignHCenter)
@@ -7819,12 +7827,12 @@ class Ui_Widget(object):
         self.verticalLayout_33.setObjectName(u"verticalLayout_33")
         self.label_17 = QLabel(self.frame_34)
         self.label_17.setObjectName(u"label_17")
-        self.label_17.setMinimumSize(QSize(400, 400))
-        self.label_17.setMaximumSize(QSize(600, 400))
+        self.label_17.setMinimumSize(QSize(700, 600))
+        self.label_17.setMaximumSize(QSize(700, 600))
         self.label_17.setSizeIncrement(QSize(0, 0))
         self.label_17.setScaledContents(True)
 
-        self.verticalLayout_33.addWidget(self.label_17, 0, Qt.AlignmentFlag.AlignHCenter)
+        self.verticalLayout_33.addWidget(self.label_17, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignVCenter)
 
 
         self.verticalLayout_30.addWidget(self.frame_34)
@@ -8148,7 +8156,7 @@ class Ui_Widget(object):
         self.verticalLayout_39.setObjectName(u"verticalLayout_39")
         self.label_20 = QLabel(self.frame_41)
         self.label_20.setObjectName(u"label_20")
-        self.label_20.setFont(font27)
+        self.label_20.setFont(font16)
         self.label_20.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_39.addWidget(self.label_20, 0, Qt.AlignmentFlag.AlignHCenter)
@@ -8205,7 +8213,7 @@ class Ui_Widget(object):
         self.verticalLayout_136.setObjectName(u"verticalLayout_136")
         self.label_77 = QLabel(self.frame_154)
         self.label_77.setObjectName(u"label_77")
-        self.label_77.setFont(font27)
+        self.label_77.setFont(font16)
         self.label_77.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_136.addWidget(self.label_77, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -8251,7 +8259,7 @@ class Ui_Widget(object):
         self.label_79 = QLabel(self.frame_157)
         self.label_79.setObjectName(u"label_79")
         self.label_79.setMaximumSize(QSize(16777215, 70))
-        self.label_79.setFont(font27)
+        self.label_79.setFont(font16)
         self.label_79.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_138.addWidget(self.label_79, 0, Qt.AlignmentFlag.AlignHCenter|Qt.AlignmentFlag.AlignTop)
@@ -8674,7 +8682,7 @@ class Ui_Widget(object):
         self.push_backButton_9.setSizePolicy(sizePolicy1)
         self.push_backButton_9.setMinimumSize(QSize(450, 70))
         self.push_backButton_9.setMaximumSize(QSize(550, 100))
-        self.push_backButton_9.setFont(font25)
+        self.push_backButton_9.setFont(font26)
         self.push_backButton_9.setStyleSheet(u"QPushButton{\n"
 "	background-color: qlineargradient(spread:pad, x1:0.27, y1:0, x2:0.58, y2:1, stop:0 rgba(255, 178, 102, 255), stop:1 rgba(82, 64, 0, 255));\n"
 "	color: rgb(255, 255, 255);\n"
@@ -8709,7 +8717,7 @@ class Ui_Widget(object):
         self.pushButton_10.setSizePolicy(sizePolicy1)
         self.pushButton_10.setMinimumSize(QSize(450, 70))
         self.pushButton_10.setMaximumSize(QSize(550, 100))
-        self.pushButton_10.setFont(font25)
+        self.pushButton_10.setFont(font26)
         self.pushButton_10.setStyleSheet(u"QPushButton{\n"
 "	\n"
 "	background-color: qlineargradient(spread:pad, x1:0.5, y1:0.00568182, x2:0.51, y2:1, stop:0 rgba(32, 247, 2, 255), stop:1 rgba(12, 92, 0, 255));\n"
@@ -9813,7 +9821,7 @@ class Ui_Widget(object):
         self.verticalLayout_325.setObjectName(u"verticalLayout_325")
         self.label_180 = QLabel(self.frame_390)
         self.label_180.setObjectName(u"label_180")
-        self.label_180.setFont(font27)
+        self.label_180.setFont(font16)
         self.label_180.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_325.addWidget(self.label_180)
@@ -9831,7 +9839,7 @@ class Ui_Widget(object):
         self.label_181 = QLabel(self.frame_391)
         self.label_181.setObjectName(u"label_181")
         self.label_181.setMinimumSize(QSize(500, 400))
-        self.label_181.setMaximumSize(QSize(500, 400))
+        self.label_181.setMaximumSize(QSize(500, 500))
         self.label_181.setStyleSheet(u"QLabel{\n"
 "	border-radius: 20px;\n"
 "}")
@@ -9854,14 +9862,14 @@ class Ui_Widget(object):
         self.verticalLayout_326.setObjectName(u"verticalLayout_326")
         self.frame_393 = QFrame(self.frame_392)
         self.frame_393.setObjectName(u"frame_393")
-        self.frame_393.setMaximumSize(QSize(16777215, 100))
+        self.frame_393.setMaximumSize(QSize(16777215, 70))
         self.frame_393.setFrameShape(QFrame.Shape.StyledPanel)
         self.frame_393.setFrameShadow(QFrame.Shadow.Raised)
         self.verticalLayout_327 = QVBoxLayout(self.frame_393)
         self.verticalLayout_327.setObjectName(u"verticalLayout_327")
         self.label_182 = QLabel(self.frame_393)
         self.label_182.setObjectName(u"label_182")
-        self.label_182.setFont(font27)
+        self.label_182.setFont(font16)
         self.label_182.setStyleSheet(u"color: rgb(255, 255, 255);")
 
         self.verticalLayout_327.addWidget(self.label_182)
@@ -9907,7 +9915,7 @@ class Ui_Widget(object):
         self.push_backButton_11 = QPushButton(self.frame_395)
         self.push_backButton_11.setObjectName(u"push_backButton_11")
         self.push_backButton_11.setMinimumSize(QSize(300, 70))
-        self.push_backButton_11.setFont(font25)
+        self.push_backButton_11.setFont(font26)
         self.push_backButton_11.setStyleSheet(u"QPushButton{\n"
 "	background-color: qlineargradient(spread:pad, x1:0.27, y1:0, x2:0.58, y2:1, stop:0 rgba(255, 178, 102, 255), stop:1 rgba(82, 64, 0, 255));\n"
 "	color: rgb(255, 255, 255);\n"
@@ -9970,7 +9978,7 @@ class Ui_Widget(object):
         self.pushButton_118.setObjectName(u"pushButton_118")
         self.pushButton_118.setMinimumSize(QSize(400, 70))
         self.pushButton_118.setMaximumSize(QSize(16777215, 16777215))
-        self.pushButton_118.setFont(font25)
+        self.pushButton_118.setFont(font26)
         self.pushButton_118.setStyleSheet(u"QPushButton{\n"
 "	\n"
 "	background-color: qlineargradient(spread:pad, x1:0.5, y1:0.00568182, x2:0.51, y2:1, stop:0 rgba(32, 247, 2, 255), stop:1 rgba(12, 92, 0, 255));\n"
@@ -10991,7 +10999,7 @@ class Ui_Widget(object):
         self.label_13.setText(QCoreApplication.translate("Widget", u"\u041e\u043f\u0438\u0441\u0430\u043d\u0438\u0435:\n"
 "\u041b\u0435\u043d\u0442\u0438\u0433\u043e, \u043d\u0435\u0440\u043e\u0432\u043d\u044b\u0435 \u043a\u0440\u0430\u044f.", None))
         self.label_23.setText(QCoreApplication.translate("Widget", u"<html><head/><body><p><br/></p></body></html>", None))
-        self.label_26.setText(QCoreApplication.translate("Widget", u"\u041d\u043e\u0441, \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435 1", None))
+        self.label_26.setText("")
         self.label_27.setText("")
         self.pushButton.setText(QCoreApplication.translate("Widget", u"\u041d\u043e\u0432\u043e\u0435\n"
 "\u0438\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435", None))
